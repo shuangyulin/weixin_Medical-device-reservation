@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.dao.YiliaoqixieDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.entity.YiliaoqixieEntity" id="yiliaoqixieMap">
+        <result property="qixiebianhao" column="qixiebianhao"/>
+        <result property="qixiemingcheng" column="qixiemingcheng"/>
+        <result property="qixieleixing" column="qixieleixing"/>
+        <result property="qixiezhaopian" column="qixiezhaopian"/>
+        <result property="zuyongfeiyong" column="zuyongfeiyong"/>
+        <result property="qixiejianjie" column="qixiejianjie"/>
+        <result property="qixiexiangqing" column="qixiexiangqing"/>
+        <result property="discussnum" column="discussnum"/>
+        <result property="storeupnum" column="storeupnum"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.entity.vo.YiliaoqixieVO" >
+		SELECT * FROM yiliaoqixie  yiliaoqixie         
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.entity.vo.YiliaoqixieVO" >
+		SELECT  yiliaoqixie.* FROM yiliaoqixie  yiliaoqixie 	
+ 		<where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.entity.view.YiliaoqixieView" >
+
+		SELECT  yiliaoqixie.* FROM yiliaoqixie  yiliaoqixie 	        
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.entity.view.YiliaoqixieView" >
+		SELECT * FROM yiliaoqixie  yiliaoqixie <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

@@ -1,0 +1,223 @@
+package com.entity.vo;
+
+import com.entity.GuihaixiaoduEntity;
+
+import com.baomidou.mybatisplus.annotations.TableName;
+import java.util.Date;
+import org.springframework.format.annotation.DateTimeFormat;
+
+import com.fasterxml.jackson.annotation.JsonFormat;
+import java.io.Serializable;
+ 
+
+/**
+ * 归还消毒
+ * @author 
+ * @email 
+ * @date 2025-04-16 16:05:42
+ */
+public class GuihaixiaoduVO  implements Serializable {
+	private static final long serialVersionUID = 1L;
+
+	 			
+	/**
+	 * 器械名称
+	 */
+	
+	private String qixiemingcheng;
+		
+	/**
+	 * 器械类型
+	 */
+	
+	private String qixieleixing;
+		
+	/**
+	 * 器械照片
+	 */
+	
+	private String qixiezhaopian;
+		
+	/**
+	 * 登记时间
+	 */
+		
+	@JsonFormat(locale="zh", timezone="GMT+8", pattern="yyyy-MM-dd HH:mm:ss")
+	@DateTimeFormat 
+	private Date dengjishijian;
+		
+	/**
+	 * 归还备注
+	 */
+	
+	private String guihaibeizhu;
+		
+	/**
+	 * 用户账号
+	 */
+	
+	private String yonghuzhanghao;
+		
+	/**
+	 * 用户姓名
+	 */
+	
+	private String yonghuxingming;
+		
+	/**
+	 * 是否审核
+	 */
+	
+	private String sfsh;
+		
+	/**
+	 * 审核回复
+	 */
+	
+	private String shhf;
+				
+	
+	/**
+	 * 设置：器械名称
+	 */
+	 
+	public void setQixiemingcheng(String qixiemingcheng) {
+		this.qixiemingcheng = qixiemingcheng;
+	}
+	
+	/**
+	 * 获取：器械名称
+	 */
+	public String getQixiemingcheng() {
+		return qixiemingcheng;
+	}
+				
+	
+	/**
+	 * 设置：器械类型
+	 */
+	 
+	public void setQixieleixing(String qixieleixing) {
+		this.qixieleixing = qixieleixing;
+	}
+	
+	/**
+	 * 获取：器械类型
+	 */
+	public String getQixieleixing() {
+		return qixieleixing;
+	}
+				
+	
+	/**
+	 * 设置：器械照片
+	 */
+	 
+	public void setQixiezhaopian(String qixiezhaopian) {
+		this.qixiezhaopian = qixiezhaopian;
+	}
+	
+	/**
+	 * 获取：器械照片
+	 */
+	public String getQixiezhaopian() {
+		return qixiezhaopian;
+	}
+				
+	
+	/**
+	 * 设置：登记时间
+	 */
+	 
+	public void setDengjishijian(Date dengjishijian) {
+		this.dengjishijian = dengjishijian;
+	}
+	
+	/**
+	 * 获取：登记时间
+	 */
+	public Date getDengjishijian() {
+		return dengjishijian;
+	}
+				
+	
+	/**
+	 * 设置：归还备注
+	 */
+	 
+	public void setGuihaibeizhu(String guihaibeizhu) {
+		this.guihaibeizhu = guihaibeizhu;
+	}
+	
+	/**
+	 * 获取：归还备注
+	 */
+	public String getGuihaibeizhu() {
+		return guihaibeizhu;
+	}
+				
+	
+	/**
+	 * 设置：用户账号
+	 */
+	 
+	public void setYonghuzhanghao(String yonghuzhanghao) {
+		this.yonghuzhanghao = yonghuzhanghao;
+	}
+	
+	/**
+	 * 获取：用户账号
+	 */
+	public String getYonghuzhanghao() {
+		return yonghuzhanghao;
+	}
+				
+	
+	/**
+	 * 设置：用户姓名
+	 */
+	 
+	public void setYonghuxingming(String yonghuxingming) {
+		this.yonghuxingming = yonghuxingming;
+	}
+	
+	/**
+	 * 获取：用户姓名
+	 */
+	public String getYonghuxingming() {
+		return yonghuxingming;
+	}
+				
+	
+	/**
+	 * 设置：是否审核
+	 */
+	 
+	public void setSfsh(String sfsh) {
+		this.sfsh = sfsh;
+	}
+	
+	/**
+	 * 获取：是否审核
+	 */
+	public String getSfsh() {
+		return sfsh;
+	}
+				
+	
+	/**
+	 * 设置：审核回复
+	 */
+	 
+	public void setShhf(String shhf) {
+		this.shhf = shhf;
+	}
+	
+	/**
+	 * 获取：审核回复
+	 */
+	public String getShhf() {
+		return shhf;
+	}
+			
+}
